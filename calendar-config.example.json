@@ -1,0 +1,10 @@
+[
+  {
+    "calendarName": "DevPR",
+    "url": "https://my.calendar/ical/basic.ics"
+  },
+  {
+    "calendarName": "Personal",
+    "url": "https://another.calendar/ical/basic.ics"
+  }
+]
